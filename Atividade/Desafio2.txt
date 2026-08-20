@@ -1,0 +1,41 @@
+using static System.Runtime.InteropServices.JavaScript.JSType;
+
+List<int> Numeros = new List<int>();
+
+Console.WriteLine("Digite os números (Digite 0 para sair)");
+
+int num = -1;
+
+while (num != 0)
+{
+    Console.WriteLine("Digite um número");
+    num = int.Parse(Console.ReadLine());
+
+    if (num > 0)
+    {
+        Numeros.Add(num);
+    }
+}
+
+int somaNumeros = 0;
+
+foreach (int n in Numeros)
+{
+    somaNumeros += n;
+}
+
+int mutNumeros = 1;
+
+foreach (int n in Numeros)
+{
+    mutNumeros *= n;
+}
+
+int maior = Numeros.Max();
+int menor = Numeros.Min();
+
+Console.WriteLine(Numeros);
+Console.WriteLine("A soma de todos os número é de: " + somaNumeros);
+Console.WriteLine("A mutiplicação de todos os número é de: " + mutNumeros);
+Console.WriteLine("O maior número é: " + maior);
+Console.WriteLine("O menor número é: " + menor);
