@@ -1,0 +1,13 @@
+list<string> Bancos = new List<string> { "Banco do Brasil", "Caixa", "Santander" };
+
+foreach (var banco in bancos)
+{
+console.writeline(banco);
+}
+
+for (int i = 0; i < Bancos.Count; i++)
+{
+Console.writeLine(Bancos[1]);
+}
+
+Bancos.ForEach(Console.WriteLine);
